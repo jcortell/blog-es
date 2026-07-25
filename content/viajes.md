@@ -1,6 +1,6 @@
 ---
 title: Viajes
-date: 2026-07-01T01:50:28+00:00
+date: 2026-07-25T01:50:28+00:00
 author: Jorge Cortell
 comments: false     # set false to hide Disqus
 share: false        # set false to share buttons, menu "main" set to "main" to add this content to the main menu
@@ -12,8 +12,9 @@ Aquí están mis **próximos** viajes (más abajo están mis viajes, conferenci
 
 **2026**
 
-* **15-18/07/26, Taipei, Zhubei, y Taichiung (Taiwán)**, Viaje de negocios para asistir a [BioAsia](https://bioasiataiwan.com/)) y la Gala del Premio de Innovación de PharmaEssentia
-* **21/10-04/11/26, Madrid y Valencia (España), Aviñón, Arlés, Viviers, Tournón, Vienne, Lión (Francia)**, Viaje de negocios para participar en un [Evento en la Fundación Rafael del Pino](https://frdelpino.es/eventos/), dar una charla en [VDS](https://vds.tech/), y Viaje personal [invitado a un crucero fluvial por el Rin en la Provenza](https://www.vikingrivercruises.com/cruise-destinations/europe/lyon-provence/2026-avignon-lyon/index.html).
+* **21-22/10/26, Valencia (España)**, Viaje de negocios para dar una charla en [VDS](https://vds.tech/).
+* **25/10-01/11/26, Aviñón, Arlés, Viviers, Tournón, Vienne, Lión (Francia)**, Viaje personal [invitado a un crucero fluvial por el Rin en la Provenza](https://www.vikingrivercruises.com/cruise-destinations/europe/lyon-provence/2026-avignon-lyon/index.html).
+* **05/11/26, Madrid (España)**, Viaje de negocios para participar en un [Evento en la Fundación Rafael del Pino](https://frdelpino.es/eventos/).
 * **06-09/11/26, Berlín (Alemania)**, Viaje de negocios para asistir a [Falling Walls Science Summit](https://falling-walls.com/) como invitado de honor.
 
 
@@ -26,6 +27,7 @@ https://www.jetlovers.com/flights/map/?w=1000&h=700&uid=11060
 
 **2026**
 
+* **15-18/07/26, Taipei, Zhubei, y Taichiung (Taiwán)**, Viaje de negocios para asistir a [BioAsia](https://bioasiataiwan.com/)) y la Gala del Premio de Innovación de PharmaEssentia
 * **01-13/06/26, Madrid y Valencia (España)**, Viaje de negocios con los miembros de TECH Tokyo
 * **23-28/03/26, Boston (EE. UU.)**, Viaje de negocios para reunirme con laboratorios y startups de Harvard
 * **02-03/02/26, Hong Kong (China)**, Viaje de negocios para reunirme con ABIC
