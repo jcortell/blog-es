@@ -1,6 +1,6 @@
 ---
 title: Viajes
-date: 2026-07-25T01:50:28+00:00
+date: 2026-08-07T01:50:28+00:00
 author: Jorge Cortell
 comments: false     # set false to hide Disqus
 share: false        # set false to share buttons, menu "main" set to "main" to add this content to the main menu
@@ -12,6 +12,7 @@ Aquí están mis **próximos** viajes (más abajo están mis viajes, conferenci
 
 **2026**
 
+* **14-19/08/26, Da Nang, Hue, Hoi An (Vietnam)**, Viaje personal 
 * **21-22/10/26, Valencia (España)**, Viaje de negocios para dar una charla en [VDS](https://vds.tech/).
 * **25/10-01/11/26, Aviñón, Arlés, Viviers, Tournón, Vienne, Lión (Francia)**, Viaje personal [invitado a un crucero fluvial por el Rin en la Provenza](https://www.vikingrivercruises.com/cruise-destinations/europe/lyon-provence/2026-avignon-lyon/index.html).
 * **05/11/26, Madrid (España)**, Viaje de negocios para participar en un [Evento en la Fundación Rafael del Pino](https://frdelpino.es/eventos/).
