@@ -1,6 +1,6 @@
 ---
 title: Viajes
-date: 2026-09-08T01:50:28+00:00
+date: 2026-09-25T01:50:28+00:00
 author: Jorge Cortell
 comments: false     # set false to hide Disqus
 share: false        # set false to share buttons, menu "main" set to "main" to add this content to the main menu
@@ -12,12 +12,15 @@ Aquí están mis **próximos** viajes (más abajo están mis viajes, conferenci
 
 **2026**
 
+* **29-09/05-10/26, Cambridge, MA (EE. UU.)**, Viaje de negocios 
 * **13-16/10/26, Ciudad de México, Monterrey (México)**, Viaje de negocios 
 * **16-19/10/26, Bogotá (Colombia)**, Viaje de negocios 
-* **20-24/10/26, Valencia (España)**, Viaje de negocios para dar una charla en [VDS](https://vds.tech/).
+* **20-24/10/26, Valencia (España)**, Viaje de negocios para dar una charla en [VDS](https://vds.tech/)
 * **25/10-01/11/26, Marsella, Aviñón, Arlés, Viviers, Tournón, Vienne, Lión (Francia)**, Viaje personal [invitado a un crucero fluvial por el Rin en la Provenza](https://www.vikingrivercruises.com/cruise-destinations/europe/lyon-provence/2026-avignon-lyon/index.html).
-* **05/11/26, Madrid (España)**, Viaje de negocios para participar en un [Evento en la Fundación Rafael del Pino](https://frdelpino.es/eventos/).
-* **06-09/11/26, Berlín (Alemania)**, Viaje de negocios para asistir a [Falling Walls Science Summit](https://falling-walls.com/) como invitado de honor.
+* **05/11/26, Madrid (España)**, Viaje de negocios para participar en un [Evento en la Fundación Rafael del Pino](https://frdelpino.es/eventos/)
+* **06/11/26, Zurich (Suiza)**, Viaje personal
+* **07-08/11/26, Berlín (Alemania)**, Viaje de negocios para asistir a [Falling Walls Science Summit](https://falling-walls.com/) como invitado de honor
+* **09/11/26, Frankfurt (Alemania)**, Viaje de negocios
 
 
 **ANTERIORES:**
