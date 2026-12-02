@@ -1,6 +1,6 @@
 ---
 title: Viajes
-date: 2026-09-25T01:50:28+00:00
+date: 2026-12-01T01:50:28+00:00
 author: Jorge Cortell
 comments: false     # set false to hide Disqus
 share: false        # set false to share buttons, menu "main" set to "main" to add this content to the main menu
@@ -9,6 +9,18 @@ Aquí están mis **próximos** viajes (más abajo están mis viajes, conferenci
 
 **En negrilla** = confirmado; de lo contrario = sin confirmar:
 
+
+**2026**
+
+* **07-10/12/26, Seúl (Corea del Sur)**, Viaje de negocios 
+* **21-29/12/26, Valencia (España)**, Viaje personal
+
+**ANTERIORES:**
+
+<div style="text-align: center;">
+  <img src="https://chart.apis.google.com/chart?cht=t&chs=440x220&chco=ffffff,3399ff,3399ff&chf=bg,s,eaf7fe&chtm=world&chld=ALADAQAGARAWAUATBDBEBMBRBGKHCACLCNCOHRCZDKDMDOECEEFIFRDEGRVAHKHUISINIDIEITJPKRLVLILTLUMYMTMXMCMENLNZNOPAPYPEPLPTPRRORUKNLCVCSMSTRSSGSKSIESSECHTHTNTRAEGBUSUYVEVN&chd=s:00000000000000000000000000000000000000000000000000000000000000000000000000000000" alt="Made with BigHugeLabs.com">
+</div>
+https://www.jetlovers.com/flights/map/?w=1000&h=700&uid=11060
 
 **2026**
 
@@ -21,17 +33,6 @@ Aquí están mis **próximos** viajes (más abajo están mis viajes, conferenci
 * **06/11/26, Zurich (Suiza)**, Viaje personal
 * **07-08/11/26, Berlín (Alemania)**, Viaje de negocios para asistir a [Falling Walls Science Summit](https://falling-walls.com/) como invitado de honor
 * **09/11/26, Frankfurt (Alemania)**, Viaje de negocios
-
-
-**ANTERIORES:**
-
-<div style="text-align: center;">
-  <img src="https://chart.apis.google.com/chart?cht=t&chs=440x220&chco=ffffff,3399ff,3399ff&chf=bg,s,eaf7fe&chtm=world&chld=ALADAQAGARAWAUATBDBEBMBRBGKHCACLCNCOHRCZDKDMDOECEEFIFRDEGRVAHKHUISINIDIEITJPKRLVLILTLUMYMTMXMCMENLNZNOPAPYPEPLPTPRRORUKNLCVCSMSTRSSGSKSIESSECHTHTNTRAEGBUSUYVEVN&chd=s:00000000000000000000000000000000000000000000000000000000000000000000000000000000" alt="Made with BigHugeLabs.com">
-</div>
-https://www.jetlovers.com/flights/map/?w=1000&h=700&uid=11060
-
-**2026**
-
 * **14-19/08/26, Da Nang, Hue, Hoi An (Vietnam)**, Viaje personal 
 * **15-18/07/26, Taipei, Zhubei, y Taichiung (Taiwán)**, Viaje de negocios para asistir a [BioAsia](https://bioasiataiwan.com/)) y la Gala del Premio de Innovación de PharmaEssentia
 * **01-13/06/26, Madrid y Valencia (España)**, Viaje de negocios con los miembros de TECH Tokyo
