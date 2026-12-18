@@ -27,6 +27,8 @@ canonifyurls = true
     [markup.goldmark.renderer]
       unsafe = true
 
+ignoreLogs = ['warning-goldmark-raw-html']
+
 [permalinks]
   post = "/:year/:month/:slug/"
 
