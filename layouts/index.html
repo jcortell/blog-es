@@ -1,0 +1,16 @@
+{{ define "main" }}
+  <section class="post-list">
+    {{ $pages := where .Site.RegularPages "Type" "in" (slice "posts" "post") }}
+    {{ $paginator := .Paginate $pages }}
+    {{ range $paginator.Pages }}
+      <article class="post-summary">
+        <h2><a href="{{ .Permalink }}">{{ .Title }}</a></h2>
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+        <p>{{ .Summary }}</p>
+        <a href="{{ .Permalink }}" class="read-more">Read more &rarr;</a>
+      </article>
+    {{ end }}
+  </section>
+
+  {{ template "_internal/pagination.html" . }}
+{{ end }}
