@@ -22,6 +22,11 @@ googleAnalytics = "UA-51273041-1"
 paginate = 7
 canonifyurls = true
 
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
 [permalinks]
   post = "/:year/:month/:slug/"
 
